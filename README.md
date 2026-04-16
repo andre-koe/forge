@@ -1,5 +1,7 @@
 # Forge
 
+**DEVELOPMENT CURRENTLY ON HOLD**
+
 [![CI](https://github.com/andre-koe/forge/actions/workflows/ci.yml/badge.svg)](https://github.com/andre-koe/forge/actions/workflows/ci.yml)
 [![Go Report Card](https://goreportcard.com/badge/github.com/andre-koe/forge)](https://goreportcard.com/report/github.com/andre-koe/forge)
 [![License](https://img.shields.io/github/license/andre-koe/forge)](LICENSE)
